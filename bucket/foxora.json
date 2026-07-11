@@ -1,12 +1,12 @@
 {
-  "version": "5.0.2",
+  "version": "5.0.3",
   "description": "Foxora — the agent terminal. A fast, native CLI for running Foxora's AI agents.",
   "homepage": "https://foxora.ai",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/foxora-ai/releases/releases/download/cli-v5.0.2/foxora-x86_64-pc-windows-msvc.tar.gz",
-      "hash": "6dd5f01f95699b8b49dd70df1f2fee2401c352d76ce5299ed4840a49635a2f46",
+      "url": "https://github.com/foxora-ai/releases/releases/download/cli-v5.0.3/foxora-x86_64-pc-windows-msvc.tar.gz",
+      "hash": "f6c59cb19c9ae981ea881b346a1f59f6ce784d6038e49439a65b0b5a4e4b52e0",
       "bin": "foxora.exe"
     }
   },
